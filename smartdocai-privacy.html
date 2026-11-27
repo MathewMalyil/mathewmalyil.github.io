@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartDocAI Privacy Policy</title>
+  <style>
+    :root { --primary-color:#0d47a1; --text-color:#212121; --bg-color:#fafafa; --card-bg:#fff; --border-color:#e0e0e0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.6; color:var(--text-color); background:var(--bg-color); margin:0; padding:20px; }
+    .container { max-width:800px; margin:0 auto; background:var(--card-bg); padding:40px; border-radius:8px; box-shadow:0 2px 4px rgba(0,0,0,.1); border:1px solid var(--border-color); }
+    h1,h2 { color:var(--primary-color); } h1 { border-bottom:2px solid var(--primary-color); padding-bottom:10px; margin-top:0; } h2 { margin-top:24px; }
+    .meta { color:#666; font-size:.9em; margin-bottom:24px; } ul { padding-left:20px; } li { margin-bottom:8px; }
+    a { color:var(--primary-color); text-decoration:none; } a:hover { text-decoration:underline; }
+    .footer { margin-top:40px; padding-top:20px; border-top:1px solid var(--border-color); font-size:.9em; color:#666; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>SmartDocAI Privacy Policy</h1>
+    <div class="meta"><strong>Effective date:</strong> November 27, 2026<br><strong>Application:</strong> SmartDocAI for iOS<br><strong>Bundle ID:</strong> com.mmalyil.smartdocai<br><strong>Developer:</strong> Mathew Malyil<br><strong>Contact:</strong> <a href="mailto:malyilmathew@gmail.com">malyilmathew@gmail.com</a></div>
+
+    <h2>1. Introduction</h2>
+    <p>SmartDocAI scans pages, keeps PDFs and spreadsheets on your iPhone, and can ask an AI model about text you choose to send. This policy explains what the iOS app processes and where that information is handled. There is no SmartDocAI document cloud. Your files are not uploaded to an account we operate.</p>
+
+    <h2>2. Camera and photos</h2>
+    <p>When you scan a page, SmartDocAI uses the camera. When you choose From photos, or save an export to your photo library, it uses Photos access. Those permissions are used to capture or import the pages you select and, if you ask, to write an image you export. The app does not browse your library in the background.</p>
+
+    <h2>3. On-device Vision and OCR</h2>
+    <p>Page edges are detected on the device with Apple’s Vision framework so you can adjust the crop. Text recognition for a scanned page, and table recognition for Image to Excel, also run on the device with Vision. Those steps do not send the camera frame or the photo to us.</p>
+
+    <h2>4. Files stored on the device</h2>
+    <p>Saved PDFs, spreadsheets, and Word reports stay in the app’s local Files storage on the iPhone. Sharing or exporting happens only when you use the system share sheet or another export you start. Deleting the app removes that local container from the device. It does not remove files you already exported, or copies in an iPhone backup managed by Apple.</p>
+
+    <h2>5. Analyse and Excel to Word</h2>
+    <p>When you use Analyse, or the short AI summary inside Excel to Word, SmartDocAI sends the text you submit over HTTPS to <a href="https://smartdoc-ai-backend.vercel.app/">smartdoc-ai-backend.vercel.app</a>. That service forwards the request to Groq to produce the reply. The request is the message content needed for that answer, not your whole Files library. Scanning, cropping, OCR, and saving a PDF do not use this service. Do not send passwords, payment card numbers, or government ID numbers in an Analyse message if you do not want that text processed by this path.</p>
+
+    <h2>6. Document Pro and Apple StoreKit</h2>
+    <p>Document Pro (lifetime <code>document_pro</code>, yearly <code>document_pro_yearly</code>, and monthly <code>document_pro_monthly</code>) is sold and restored through Apple StoreKit. Apple processes the purchase under Apple’s terms and privacy policy. SmartDocAI does not receive your Apple ID password or your card number.</p>
+
+    <h2>7. What we do not operate</h2>
+    <ul>
+      <li>No SmartDocAI account and no document cloud.</li>
+      <li>No advertising SDK, analytics SDK, or tracking across other companies’ apps.</li>
+      <li>No sale of your documents or messages.</li>
+    </ul>
+
+    <h2>8. Children</h2>
+    <p>SmartDocAI is a general-purpose document tool and is not directed to children. We do not knowingly collect children’s personal information through a service we operate.</p>
+
+    <h2>9. Changes</h2>
+    <p>If the app’s handling changes, this page will be updated and the effective date above will change.</p>
+
+    <h2>10. Contact</h2>
+    <p>Privacy questions: <a href="mailto:malyilmathew@gmail.com">malyilmathew@gmail.com</a>. Product help is on the <a href="smartdocai-support.html">SmartDocAI Support page</a>.</p>
+
+    <div class="footer"><p>&copy; 2026 Mathew Malyil. All rights reserved. | <a href="smartdocai-support.html">Support</a></p></div>
+  </div>
+</body>
+</html>
